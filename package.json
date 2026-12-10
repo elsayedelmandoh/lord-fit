@@ -9,6 +9,7 @@
     "preview": "vite preview --port 4173 --strictPort"
   },
   "devDependencies": {
+    "puppeteer-core": "^26.1.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.2"
   }

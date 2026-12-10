@@ -4,6 +4,8 @@ A subscription coaching platform for fitness trainers, built on three levels: th
 
 **Live demo:** https://elsayedelmandoh-lord-fit.static.hf.space
 
+**Demo video (34s):** https://youtu.be/sTVlmJxnrjw
+
 No signup and no server: open the link, pick a portal, and everything works.
 
 ## The three levels
@@ -37,6 +39,10 @@ No signup and no server: open the link, pick a portal, and everything works.
 - One store module owns the data model, the subscription arithmetic and every mutation. State is persisted to `localStorage`, so a reload keeps the workspace exactly as it was.
 - Two dictionaries (Arabic and English) hold every string; switching language sets `dir` on the document and re-renders, so the layout flips immediately. Layout uses CSS logical properties throughout, which is what makes the same stylesheet work in both directions.
 - The design tokens (ink, panels, accent, rules) are CSS custom properties, and the light theme is the same token set with different values.
+
+## The demo video
+
+`scripts/record-demo.mjs` is the recorder that produced it: it drives a headless Chrome through the live site over CDP, captures the screencast frames, and the frames are assembled with ffmpeg. Run it with `node scripts/record-demo.mjs` (it needs `puppeteer-core` and a local Chrome).
 
 ## Run it locally
 
