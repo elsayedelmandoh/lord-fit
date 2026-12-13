@@ -59,3 +59,10 @@ npm run build    # type-check + production build into dist/
 - Subscription reminders are evaluated when the app opens, and the log records what was due at that moment. A hosted deployment runs the same rules from a scheduled job, so a reminder fires whether or not the coach has the page open.
 - Video uploads keep a browser object URL, which is valid for the current session; YouTube and Vimeo links persist. A hosted deployment stores the uploaded file in object storage.
 - No payments: the platform price per coach is a plan attribute, not a checkout.
+
+## Author
+
+**Elsayed Elmandoh** - NLP/LLM Engineer
+
+- Portfolio: [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+- GitHub: [@elsayedelmandoh](https://github.com/elsayedelmandoh)
