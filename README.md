@@ -40,6 +40,22 @@ No signup and no server: open the link, pick a portal, and everything works.
 - Two dictionaries (Arabic and English) hold every string; switching language sets `dir` on the document and re-renders, so the layout flips immediately. Layout uses CSS logical properties throughout, which is what makes the same stylesheet work in both directions.
 - The design tokens (ink, panels, accent, rules) are CSS custom properties, and the light theme is the same token set with different values.
 
+## Build
+
+`npm run build` runs the TypeScript check (`tsc --noEmit`) and then the Vite production build. Result of the last run on a clean install (`npm ci`, Node v22.23.5, npm 10.9.9):
+
+```
+> tsc --noEmit && vite build
+vite v8.4.2 building client environment for production...
+✓ 13 modules transformed.
+dist/index.html                  1.32 kB │ gzip:  0.77 kB
+dist/assets/index-J5iyGgap.css  21.87 kB │ gzip:  4.77 kB
+dist/assets/index-C2Dph9Jw.js   88.25 kB │ gzip: 21.67 kB
+✓ built in 46ms
+```
+
+Exit code 0: the type check passed and `dist/` came out at 124 KB.
+
 ## The demo video
 
 `scripts/record-demo.mjs` is the recorder that produced it: it drives a headless Chrome through the live site over CDP, captures the screencast frames, and the frames are assembled with ffmpeg. Run it with `node scripts/record-demo.mjs` (it needs `puppeteer-core` and a local Chrome).
